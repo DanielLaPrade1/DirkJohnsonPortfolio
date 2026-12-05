@@ -252,11 +252,11 @@ var TIMELINE = [
 	},
 	{
 		date: "2001–2026",
-		text: "Assistant professor of German at Hampden-Sydney College, retiring from teaching there in 2026."
+		text: "Professor of German at Hampden-Sydney College, retired from teaching there in 2026."
 	},
 	{
 		date: "Current",
-		text: "Professor of German in the General Faculty at the University of Virginia; director of the Münster Summer Program for more than fifteen years."
+		text: "Professor of German in the General Faculty at the University of Virginia"
 	}
 ];
 var COURSES = [
@@ -524,7 +524,7 @@ function App() {
 													borderColor: "rgba(247,244,238,.62)",
 													color: COLORS.ivory
 												},
-												children: [/* @__PURE__ */ jsx("span", { children: "Courses" }), /* @__PURE__ */ jsx(BookOpen, {
+												children: [/* @__PURE__ */ jsx("span", { children: "Courses Taught" }), /* @__PURE__ */ jsx(BookOpen, {
 													width: 17,
 													"aria-hidden": "true"
 												})]
@@ -658,7 +658,7 @@ function App() {
 								/* @__PURE__ */ jsx("p", {
 									className: "text-xs font-bold uppercase tracking-[.22em]",
 									style: { color: COLORS.uvaOrange },
-									children: "Courses"
+									children: "Courses Taught"
 								}),
 								/* @__PURE__ */ jsx("div", {
 									className: "mt-4 h-[3px] w-16",

@@ -48,11 +48,11 @@ const TIMELINE = [
   },
   {
     date: "2001–2026",
-    text: "Assistant professor of German at Hampden-Sydney College, retiring from teaching there in 2026.",
+    text: "Professor of German at Hampden-Sydney College, retired from teaching there in 2026.",
   },
   {
     date: "Current",
-    text: "Professor of German in the General Faculty at the University of Virginia; director of the Münster Summer Program for more than fifteen years.",
+    text: "Professor of German in the General Faculty at the University of Virginia",
   },
 ];
 
@@ -283,7 +283,7 @@ export default function App() {
                   className="inline-flex items-center gap-2 rounded-sm border px-5 py-3 text-sm font-bold"
                   style={{ borderColor: "rgba(247,244,238,.62)", color: COLORS.ivory }}
                 >
-                  <span>Courses</span>
+                  <span>Courses Taught</span>
                   <BookOpen width={17} aria-hidden="true" />
                 </a>
                 <a
@@ -410,7 +410,7 @@ export default function App() {
         <section id="courses" className="scroll-mt-20 border-y" style={{ background: COLORS.mist }}>
           <div className="mx-auto max-w-7xl px-5 py-16 sm:py-24 lg:px-8">
             <p className="text-xs font-bold uppercase tracking-[.22em]" style={{ color: COLORS.uvaOrange }}>
-              Courses
+              Courses Taught
             </p>
             <div className="mt-4 h-[3px] w-16" style={{ background: COLORS.uvaOrange }} />
             <h2
